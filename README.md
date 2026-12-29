@@ -12,11 +12,11 @@
 
 <p align="center">
   <a href="https://hello-reme.web.app"><b>▶ Open the app</b></a> ·
-  <a href="https://github.com/yejiYeo/reme-showcase/blob/main/assets/guide-ko.mp4"><b>User guide video (Korean)</b></a>
+  <a href="https://yejiyeo.github.io/reme-showcase/assets/guide-ko.mp4"><b>User guide video (Korean)</b></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/yejiYeo/reme-showcase/blob/main/assets/guide-ko.mp4"><img src="assets/guide-ko.png" width="560" alt="Watch the ReMe user guide video" /></a>
+  <a href="https://yejiyeo.github.io/reme-showcase/assets/guide-ko.mp4"><img src="assets/guide-ko.png" width="560" alt="Watch the ReMe user guide video" /></a>
 </p>
 
 ---
