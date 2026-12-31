@@ -79,7 +79,7 @@ flowchart LR
 ## Try it
 
 - **Web:** https://hello-reme.web.app (sign in with a Google account; choose English in Settings → Language)
-- **AI features (voice, fridge photos):** need an access code. Please get in touch. AI replies are in Korean for now.
+- **AI features (voice, fridge photos):** need an access code. Please get in touch. Voice chat answers in the app's language; fridge suggestions are in Korean for now.
 - **Source code access:** please get in touch.
 
 ## Contact
