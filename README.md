@@ -42,7 +42,7 @@ It runs from a 4-week reset to 4 weeks of maintenance and then everyday care. Th
 |:---:|:---:|:---:|:---:|:---:|
 | Today | Daily records | Fridge ingredients | Suggestions | Talk with AI |
 
-<sub>Screens made with sample data, including the fridge suggestions. The UI is in Korean.</sub>
+<sub>Screens made with sample data, including the fridge suggestions. Shown in Korean; the app also runs in English.</sub>
 
 ## Features
 
@@ -53,6 +53,7 @@ It runs from a 4-week reset to 4 weeks of maintenance and then everyday care. Th
 | **Fridge photo analysis** | Upload a photo and AI recognises the ingredients, then suggests groceries to buy and meals you can make. |
 | **Talk with AI** | Say "I had a glass of water" and it is logged. Mistakes can be undone. |
 | **Scheduled reminders** | Meal and water reminders arrive even when the app is closed. |
+| **Korean and English** | Switch in Settings → Language. The whole app changes in place, reminders included; the first visit follows the browser language. |
 
 ## What I cared about
 
@@ -77,8 +78,8 @@ flowchart LR
 
 ## Try it
 
-- **Web:** https://hello-reme.web.app (sign in with a Google account; the UI is in Korean)
-- **AI features (voice, fridge photos):** need an access code. Please get in touch.
+- **Web:** https://hello-reme.web.app (sign in with a Google account; choose English in Settings → Language)
+- **AI features (voice, fridge photos):** need an access code. Please get in touch. AI replies are in Korean for now.
 - **Source code access:** please get in touch.
 
 ## Contact
